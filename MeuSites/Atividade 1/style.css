@@ -1,0 +1,57 @@
+body {
+    background-color: #ffffff;
+    font-family: "Times New Roman", serif;
+    margin: 0;
+}
+
+/* Título no topo */
+header {
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 60px;
+}
+
+/* Caixa central */
+.caixa-principal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    height: 60vh;
+    text-align: center;
+}
+
+/* Texto */
+.caixa-principal p {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+/* Área dos botões */
+.botoes {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Botões */
+button {
+    background-color: rgb(24, 185, 104);
+    color: rgb(10, 0, 0);
+    border: ;
+    padding: 10px 20px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: rgba(31, 3, 3, 0.336);
+    transform: scale(1.05);
+}

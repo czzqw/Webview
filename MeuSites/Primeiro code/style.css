@@ -1,0 +1,35 @@
+
+body {
+    background-color:#e9a6a6;
+    font-family: Times New Roman;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+/*Estiliza a nossa 'caixa-principal' definida no HTML*/
+.caixa-principal{
+    background-color: rgb(220, 220, 221);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px #e9a6a6(0,0,0,0.1);
+    text-align: center;
+
+}
+/*Estiliza o Botão */
+
+button {
+    background-color: rgb(76, 100, 92);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    
+}
+
+button:hover {
+    background-color: blue;
+}
